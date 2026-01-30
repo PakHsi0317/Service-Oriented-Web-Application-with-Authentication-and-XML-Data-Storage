@@ -1,0 +1,18 @@
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.csproj.AssemblyReference.cache
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.Properties.Resources.resources
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.csproj.GenerateResource.cache
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.csproj.CoreCompileInputs.cache
+C:\Users\zero7\source\repos\WebApplication3\Encryption\bin\Debug\Encryption.exe.config
+C:\Users\zero7\source\repos\WebApplication3\Encryption\bin\Debug\Encryption.exe
+C:\Users\zero7\source\repos\WebApplication3\Encryption\bin\Debug\Encryption.pdb
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.exe
+C:\Users\zero7\source\repos\WebApplication3\Encryption\obj\Debug\Encryption.pdb
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\bin\Debug\Encryption.exe.config
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\bin\Debug\Encryption.exe
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\bin\Debug\Encryption.pdb
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.csproj.AssemblyReference.cache
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.Properties.Resources.resources
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.csproj.GenerateResource.cache
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.csproj.CoreCompileInputs.cache
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.exe
+C:\Desktop\A 9\WebApplication3(1)\WebApplication3\WebApplication3\Encryption\obj\Debug\Encryption.pdb
